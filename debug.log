@@ -1,0 +1,11 @@
+[0121/174656:ERROR:scoped_process_suspend.cc(30)] NtSuspendProcess: An attempt was made to access an exiting process.  (0xc000010a)
+[0121/174656:ERROR:process_info.cc(103)] ReadProcessMemory bool __cdecl crashpad::`anonymous-namespace'::ReadStruct<struct crashpad::process_types::PEB<struct crashpad::process_types::internal::Traits32>>(void *,unsigned __int64,struct crashpad::process_types::PEB<struct crashpad::process_types::internal::Traits32> *): Only part of a ReadProcessMemory or WriteProcessMemory request was completed. (0x12B)
+[0121/174656:ERROR:process_info.cc(542)] ReadProcessData failed
+[0121/174656:ERROR:process_reader_win.cc(233)] ReadMemory at 0x670a5d80 of 12 bytes failed: Only part of a ReadProcessMemory or WriteProcessMemory request was completed. (0x12B)
+[0121/174656:WARNING:process_snapshot_win.cc(68)] ReadMemory ExceptionInformation failed
+[0121/174656:WARNING:crash_report_exception_handler.cc(61)] ProcessSnapshotWin::Initialize failed
+[0121/174702:ERROR:exception_snapshot_win.cc(87)] thread ID 1952 not found in process
+[0121/174702:WARNING:crash_report_exception_handler.cc(61)] ProcessSnapshotWin::Initialize failed
+[0121/174708:ERROR:process_reader_win.cc(142)] SuspendThread: Access is denied. (0x5)
+[0121/174708:ERROR:exception_snapshot_win.cc(87)] thread ID 3780 not found in process
+[0121/174708:WARNING:crash_report_exception_handler.cc(61)] ProcessSnapshotWin::Initialize failed
